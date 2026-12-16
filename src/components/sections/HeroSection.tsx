@@ -11,11 +11,17 @@ export const HeroSection: React.FC = () => {
         <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-10">
           {/* Left Copy Column */}
           <div className="lg:col-span-6">
-            <SectionEyebrow variant="white">
+            {/* <SectionEyebrow variant="white">
               FOR RETAILERS &amp; DISTRIBUTORS
-            </SectionEyebrow>
+            </SectionEyebrow> */}
+            <div className="[&_*]:!text-[10px] lg:[&_*]:!text-[14px]">
+              <SectionEyebrow variant="white">
+                FOR RETAILERS &amp; DISTRIBUTORS
+              </SectionEyebrow>
+            </div>
 
-            <h1 className="mt-5 font-display text-[72px] leading-[1.06] font-extrabold tracking-[-0.025em] text-white sm:text-[52px] lg:text-[58px]">
+            {/* <h1 className="mt-5 font-display text-[72px] leading-[1.06] font-extrabold tracking-[-0.025em] text-white sm:text-[52px] lg:text-[58px]"> */}
+            <h1 className="mt-5 font-display text-[54px] leading-[56.45px] font-black tracking-normal text-white lg:text-[72px] lg:leading-[1.06] lg:font-extrabold lg:tracking-[-0.025em]">
               Turn your shop
               <br />
               into a banking
@@ -23,7 +29,8 @@ export const HeroSection: React.FC = () => {
               point.
             </h1>
 
-            <p className="mt-6 max-w-[430px] text-[15.5px] leading-[1.65] text-blue-100/75 sm:text-[16px]">
+            {/* <p className="mt-6 max-w-[430px] text-[15.5px] leading-[1.65] text-blue-100/75 sm:text-[16px]"> */}
+            <p className="mt-6 max-w-[430px] text-[14px] leading-[1.65] text-blue-100/75 lg:text-[20.28px]">
               Banking, payments aur recharge, ek hi dashboard se, apni dukaan
               par. Har transaction par kamai.
             </p>
@@ -31,14 +38,16 @@ export const HeroSection: React.FC = () => {
             <div className="mt-8">
               <Link
                 to="/auth/login"
-                className="inline-flex h-12 items-center gap-3 rounded-full bg-white px-7 text-[14px] font-semibold text-[#00206D] shadow-lg shadow-[#001242]/30 transition-all hover:-translate-y-0.5 hover:bg-blue-50"
+                // className="inline-flex h-12 items-center gap-3 rounded-full bg-white px-7 text-[14px] font-semibold text-[#00206D] shadow-lg shadow-[#001242]/30 transition-all hover:-translate-y-0.5 hover:bg-blue-50"
+                className="inline-flex h-12 items-center gap-3 rounded-full bg-white px-7 text-[11.52px] lg:text-[16.9px] font-semibold text-[#00206D] shadow-lg shadow-[#001242]/30 transition-all hover:-translate-y-0.5 hover:bg-blue-50"
               >
                 <span>Become a Fynqua Partner</span>
                 <ArrowRight className="h-4 w-4" strokeWidth={2} />
               </Link>
             </div>
 
-            <p className="mt-8 text-[10.5px] font-bold uppercase tracking-[0.18em] text-white/90">
+            {/* <p className="mt-8 text-[10.5px] font-bold uppercase tracking-[0.18em] text-white/90"> */}
+            <p className="mt-8 text-[10px] font-bold uppercase tracking-[0.18em] text-white/90 lg:text-[12.39px]">
               OWN THE COUNTER.{" "}
               <span className="font-semibold text-blue-200/60">
                 OWN THE INCOME.
@@ -68,7 +77,8 @@ export const HeroSection: React.FC = () => {
                   <div className="flex h-7 w-7 items-center justify-center rounded-md bg-[#00206D] text-white">
                     <Store className="h-3.5 w-3.5" strokeWidth={2} />
                   </div>
-                  <span className="text-[11.5px] font-semibold text-[#0F172A]">
+                  {/* <span className="text-[11.5px] font-semibold text-[#0F172A]"> */}
+                  <span className="text-[9.26px] font-semibold text-[#0F172A] sm:text-[7.41px] lg:text-[12.39px]">
                     Your shop. More services.
                   </span>
                 </div>
