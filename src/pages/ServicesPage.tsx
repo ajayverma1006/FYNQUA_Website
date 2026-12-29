@@ -77,7 +77,7 @@ export const ServicesPage: React.FC = () => {
 
             <div className="mt-6 sm:mt-7">
               <Link
-                to="/auth/login"
+                to="/get-started"
                 className="inline-flex h-11 items-center justify-center rounded-full bg-[#00206D] px-7 text-[13px] font-semibold text-white shadow-sm transition-colors hover:bg-[#032B86] sm:px-8 sm:text-[13.5px]"
               >
                 Get Started

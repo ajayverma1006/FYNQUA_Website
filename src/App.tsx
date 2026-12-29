@@ -4,8 +4,6 @@ import { MainLayout } from "./components/layout/MainLayout";
 import { HomePage } from "./pages/HomePage";
 import { ServicesPage } from "./pages/ServicesPage";
 import { PlaceholderPage } from "./pages/PlaceholderPage";
-import Signup from "./pages/auth/Signup";
-import LoginPage from "./pages/auth/LoginPage";
 import { TermsAndCondition } from "./pages/TermsAndCondition";
 import { PrivacyPolicy } from "./pages/PrivacyPolicy";
 import { RefundAndCancellationPolicy } from "./pages/RefundAndCancellationPolicy";
@@ -17,8 +15,6 @@ export const App: React.FC = () => {
       <Routes>
       {/*Routes outside of MainLayout*/}
           <Route path="/get-started" element={<LeadOnboardingPage />} />
-          <Route path="/auth/signup" element={<Signup/>} />
-          <Route path="/auth/login" element={<LoginPage />} />
  
         <Route
         path="*"
@@ -102,17 +98,7 @@ export const App: React.FC = () => {
               />
             }
           />
-          <Route
-            path="/signup"
-            element={
-              <PlaceholderPage
-                eyebrow="GET STARTED"
-                title="Create Your Fynqua Account"
-                description="Register your shop and complete KYC verification to activate services."
-                sourcePathHint="src/pages/SignUpPage.tsx"
-              />
-            }
-          />
+
 
           {/* Legal Pages */}
           <Route
