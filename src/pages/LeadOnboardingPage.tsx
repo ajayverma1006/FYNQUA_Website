@@ -3,8 +3,8 @@ import { useNavigate } from "react-router-dom";
 import { ArrowLeft, ChevronDown } from "lucide-react";
 
 /* ---------- API ---------- */
+const BASE = "/lead-api"; // vite proxy -> http://api.fynqua.com
 const ENV = (import.meta as ImportMeta & { env: Record<string, string | undefined> }).env;
-const BASE = ENV.VITE_API_BASE_URL; 
 
 async function post(path: string, body: unknown, headers: Record<string, string> = {}) {
   const res = await fetch(`${BASE}${path}`, {
