@@ -30,7 +30,7 @@ export const HeroSection: React.FC = () => {
 
             <div className="mt-8">
               <Link
-                to="/auth/login"
+                to="/get-started"
                 className="inline-flex h-12 items-center gap-3 rounded-full bg-white px-7 text-[14px] font-semibold text-[#00206D] shadow-lg shadow-[#001242]/30 transition-all hover:-translate-y-0.5 hover:bg-blue-50"
               >
                 <span>Become a Fynqua Partner</span>
