@@ -9,15 +9,23 @@ import LoginPage from "./pages/auth/LoginPage";
 import { TermsAndCondition } from "./pages/TermsAndCondition";
 import { PrivacyPolicy } from "./pages/PrivacyPolicy";
 import { RefundAndCancellationPolicy } from "./pages/RefundAndCancellationPolicy";
+import { LeadOnboardingPage } from "./pages/LeadOnboardingPage";
 
 export const App: React.FC = () => {
   return (
     <BrowserRouter>
-      <MainLayout>
-        <Routes>
-          <Route path="/" element={<HomePage />} />
+      <Routes>
+      {/*Routes outside of MainLayout*/}
+          <Route path="/get-started" element={<LeadOnboardingPage />} />
           <Route path="/auth/signup" element={<Signup/>} />
           <Route path="/auth/login" element={<LoginPage />} />
+ 
+        <Route
+        path="*"
+        element={
+          <MainLayout>
+          <Routes> 
+          <Route path="/" element={<HomePage />} />
           <Route path="/terms-and-condition" element={<TermsAndCondition />} />
           <Route path="/privacy-policy" element={<PrivacyPolicy/>} />
           <Route path="/refund-policy" element={<RefundAndCancellationPolicy/>} />
@@ -143,7 +151,10 @@ export const App: React.FC = () => {
 
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
-      </MainLayout>
+          </MainLayout>
+      }
+      />
+      </Routes>
     </BrowserRouter>
   );
 };

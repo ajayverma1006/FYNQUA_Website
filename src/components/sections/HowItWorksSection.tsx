@@ -47,7 +47,7 @@ export const HowItWorksSection: React.FC = () => {
             {/* Desktop CTA */}
             <div className="mt-8 hidden lg:block">
               <Link
-                to="/signup"
+                to="/get-started"
                 className="inline-flex h-12 items-center gap-3 rounded-full bg-white px-7 text-[14px] font-semibold text-[#00206D] transition-all hover:-translate-y-0.5 hover:bg-blue-50"
               >
                 <span>Start your journey</span>

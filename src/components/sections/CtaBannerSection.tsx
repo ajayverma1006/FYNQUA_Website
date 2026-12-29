@@ -29,7 +29,7 @@ export const CtaBannerSection: React.FC = () => {
           </div>
 
           <Link
-            to="/auth/login"
+            to="/get-started"
             className="inline-flex h-12 shrink-0 items-center justify-center rounded-full bg-white px-8 text-[14px] font-semibold text-[#116BF2] shadow-lg shadow-[#00206D]/15 transition-all hover:-translate-y-0.5 hover:bg-blue-50"
           >
             Get Started

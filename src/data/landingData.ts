@@ -231,7 +231,7 @@ export const FOOTER_COLUMNS = [
     links: [
       // { label: "About Us", to: "/about" },
       // { label: "Contact", to: "/contact" },
-      { label: "Become a Partner", to: "/#possibilities" },
+      { label: "Become a Partner", to: "/get-started" },
     ],
   },
   {
